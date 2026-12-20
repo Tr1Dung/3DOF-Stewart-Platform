@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="07/29/26||21:56:02" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Stewart_Model" uid="Stewart_Model" version="181">
+<AssemblyFile name="Stewart_Model.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Base-1" uid="Base-1" grounded="true" entityUid="Base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.042290901959139197 0.057975893501940837 0.13180884412714267</Translation>
+</Transform>
+</Instance>
+<Instance name="Hollow_cylinder-1" uid="Hollow_cylinder-1" entityUid="Hollow_cylinder*:*Default">
+<Transform>
+<Rotation>1 0 0 0 0.99999060111456095 -0.0043356294282485899 0 0.0043356294282485899 0.99999060111456095</Rotation>
+<Translation>0.042790901959139198 0.087975799513086844 0.031852200421424177</Translation>
+</Transform>
+</Instance>
+<Instance name="Cylinder-3" uid="Cylinder-3" entityUid="Cylinder*:*Default">
+<Transform>
+<Rotation>-0.62275715407948884 0.0037529591472420768 0.78240618756529201 0.0040325128083126957 0.99999061015434165 -0.0015869604905666744 -0.78240479668983798 0.0021667719739182569 -0.62276644034175954</Rotation>
+<Translation>0.12869973672479321 0.092975752654252397 0.18227435840864345</Translation>
+</Transform>
+</Instance>
+<Instance name="Hollow_cylinder-2" uid="Hollow_cylinder-2" entityUid="Hollow_cylinder*:*Default">
+<Transform>
+<Rotation>0.50000000000000466 9.0307343570113392e-07 -0.86602540378396509 -2.27557095345762e-16 0.99999999999945632 1.0427793822687228e-06 0.86602540378443593 -5.2138969093729614e-07 0.49999999999973282</Rotation>
+<Translation>-0.044061629388571388 0.087975893501932578 0.18224185161513931</Translation>
+</Transform>
+</Instance>
+<Instance name="Hollow_cylinder-3" uid="Hollow_cylinder-3" entityUid="Hollow_cylinder*:*Default">
+<Transform>
+<Rotation>0.49999999999999323 0.003752959147241977 0.86601727193956468 0 0.99999061015434165 -0.0043335439478355961 -0.86602540378444259 0.0021667719739177534 0.49999530507716394</Rotation>
+<Translation>0.12868097192905675 0.087975799603481078 0.18226352454877406</Translation>
+</Transform>
+</Instance>
+<Instance name="Cylinder-1" uid="Cylinder-1" entityUid="Cylinder*:*Default">
+<Transform>
+<Rotation>-0.99145797224336862 -9.9347515103286664e-16 0.1304265666000135 0.00056548126037543709 0.99999060111456095 0.0042985943613299913 -0.13042534073565584 0.0043356294282484277 -0.9914486536434699</Rotation>
+<Translation>0.042790901959139295 0.092975752518659638 0.031873878568565446</Translation>
+</Transform>
+</Instance>
+<Instance name="Cylinder-2" uid="Cylinder-2" entityUid="Cylinder*:*Default">
+<Transform>
+<Rotation>0.96351918511069479 9.0307343680016627e-07 0.2676392720114279 -1.0096729388372113e-06 0.99999999999945632 2.6067105149686764e-07 -0.26763927201104698 -5.2138968944024016e-07 0.96351918511108281</Rotation>
+<Translation>-0.044061624873204461 0.092975893501929877 0.18224184900819065</Translation>
+</Transform>
+</Instance>
+<Instance name="platform-1" uid="platform-1" entityUid="platform*:*Default">
+<Transform>
+<Rotation>0.99999861108405097 7.2278209064589071e-06 -0.0016666666516003473 -7.2208692721601351e-06 0.99999999996520572 4.1769979031318006e-06 0.0016666666817330262 -4.1649573195658076e-06 0.99999861110144794</Rotation>
+<Translation>0.042624314800013767 0.22217121172867679 0.13238614858093045</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>-0.092762794416288014 0.029999999999999999 0.059330127018922652</Position>
+<Axis>-0.500000000000004 0 -0.86602540378443649</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-2</Uid>
+</InstancePath>
+<Position>0.004500000000000004 -0.01999999999999999 0.0099999999999999811</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>-0.16856406460551071 0.020000000000000004 -0.091961524227065661</Position>
+<Axis>0.50000000000000411 0 0.86602540378443638</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-2</Uid>
+</InstancePath>
+<Position>-0.0099999999999999811 -0.010000000000000009 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0.0049999999999999975 0.029999999999999999 -0.11000000000000001</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-1</Uid>
+</InstancePath>
+<Position>0.0044999999999999971 -0.020000000000000018 0.010000000000000002</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0.12 0.020000000000000004 -0.10000000000000002</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-1</Uid>
+</InstancePath>
+<Position>-0.010000000000000002 -0.010000000000000023 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0.092762794416288791 0.029999999999999999 0.059330127018921319</Position>
+<Axis>0.49999999999999195 0 -0.86602540378444337</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-3</Uid>
+</InstancePath>
+<Position>-0.0045000000000000179 -0.020000000000000004 0.010000000000000009</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0.0046410161513795456 0.020000000000000004 0.19196152422706592</Position>
+<Axis>0.49999999999999195 0 -0.86602540378444337</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-3</Uid>
+</InstancePath>
+<Position>-0.009999999999999995 -0.009999999999999995 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-1</Uid>
+</InstancePath>
+<Position>0 0.10200000000000004 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Cylinder-1</Uid>
+</InstancePath>
+<Position>0 0.099999999999999992 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="LimitDistance1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cylinder-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-1</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-2</Uid>
+</InstancePath>
+<Position>0 0.10200000000000004 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Cylinder-2</Uid>
+</InstancePath>
+<Position>0 0.099999999999999978 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="LimitDistance2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cylinder-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-2</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hollow_cylinder-3</Uid>
+</InstancePath>
+<Position>0 0.10200000000000002 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Cylinder-3</Uid>
+</InstancePath>
+<Position>0 0.10000000000000005 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="LimitDistance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cylinder-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hollow_cylinder-3</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000157 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Cylinder-1</Uid>
+</InstancePath>
+<Position>0 0.1181961524227066 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>platform-1</Uid>
+</InstancePath>
+<Position>0 -0.01100000000000001 -0.10000000000000001</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Cylinder-2</Uid>
+</InstancePath>
+<Position>0 0.11819615242270665 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>platform-1</Uid>
+</InstancePath>
+<Position>-0.086602540378443671 -0.011000000000000038 0.050000000000000377</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Cylinder-3</Uid>
+</InstancePath>
+<Position>0 0.11819615242270669 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>platform-1</Uid>
+</InstancePath>
+<Position>0.086602540378444351 -0.010999999999999982 0.049999999999999184</Position>
+</ConstraintGeometry>
+</Concentric>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Base" uid="Base*:*Default" version="149">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.45354553660712282</Mass>
+<CenterOfMass>0 0.0051987516358935571 0</CenterOfMass>
+<Inertia>0.001674159490566939 0.0033384357363313612 0.0016753594905669395 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Cylinder" uid="Cylinder*:*Default" version="125">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Cylinder.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.019610751617713841</Mass>
+<CenterOfMass>0 0.055950158488666329 0</CenterOfMass>
+<Inertia>2.1450424222266808e-05 5.421935836354206e-07 2.1450424222266812e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Cylinder_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Hollow_cylinder" uid="Hollow_cylinder*:*Default" version="138">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Hollow_cylinder.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.014616591899980966</Mass>
+<CenterOfMass>0 0.038780419208541424 0</CenterOfMass>
+<Inertia>1.8888067587309158e-05 1.0885778311994553e-06 1.8814063828468023e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Hollow_cylinder_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="platform" uid="platform*:*Default" version="272">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="platform.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.38448536287964119</Mass>
+<CenterOfMass>0 0.0050053566888127749 0</CenterOfMass>
+<Inertia>0.0011639815578016728 0.0023205581971080459 0.0011641226235534078 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="platform_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

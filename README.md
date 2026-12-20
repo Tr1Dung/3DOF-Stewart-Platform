@@ -14,3 +14,15 @@ STM32H753, 3× DM542 drivers, actuator specs (200 mm stroke, 12 mm lead), 24V po
 2. Putty manual input via serial communication.
 3. Press Start/Stop button to Start and Stop the machine, respectively. An MCU reset brings all leg to home position.
 4. In putty, 2 desired Mode is available: IMU (Sensor mode)/Manual.
+
+**Repository layout**
+| Folder | Contents |
+|---|---|
+| `Core/`, `Drivers/` | STM32H753 firmware (inverse kinematics, stepper drive, BNO055 IMU, serial comms) |
+| `cad/digital_twin/` | SolidWorks parts and assembly used for the digital twin (base, platform, actuator cylinders) |
+| `simulation/matlab/` | Simulink / Simscape Multibody models (Stewart model, controller algorithm, IMU, stepper motor, full digital twin), the generated `Stewart_Model_DataFile.m`, STEP geometry and a simulation video |
+
+**Running the simulation**
+1. Open MATLAB with Simulink and Simscape Multibody installed.
+2. Run `simulation/matlab/setup_simulation.m`. It adds the folder to the path so the models find the data file and STEP geometry.
+3. Open `Stewart_Model.slx`, `Stewart_Controller_Algorithm.slx` or `Full_Digital_Twin.slx`.
