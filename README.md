@@ -20,7 +20,10 @@ STM32H753, 3× DM542 drivers, actuator specs (200 mm stroke, 12 mm lead), 24V po
 |---|---|
 | `Core/`, `Drivers/` | STM32H753 firmware (inverse kinematics, stepper drive, BNO055 IMU, serial comms) |
 | `cad/digital_twin/` | SolidWorks parts and assembly used for the digital twin (base, platform, actuator cylinders) |
+| `cad/industrial/` | SolidWorks model of the industrial platform (base, cover, ball joint, top linear-actuator mount, pin, control panel layout) and its assembly |
 | `simulation/matlab/` | Simulink / Simscape Multibody models (Stewart model, controller algorithm, IMU, stepper motor, full digital twin), the generated `Stewart_Model_DataFile.m`, STEP geometry and a simulation video |
+
+The industrial assembly also uses a pillow block (KP08) and a ZT-SMTA1-100 stepper motor model. These are vendor parts and are not included, so they show as missing when the assembly opens.
 
 **Running the simulation**
 1. Open MATLAB with Simulink and Simscape Multibody installed.
