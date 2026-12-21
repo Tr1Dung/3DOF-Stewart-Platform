@@ -6,6 +6,27 @@
 
 A 3-DOF (pitch, roll, heave) 3-RPS Stewart platform driven by three stepper-motor electric linear actuators and controlled by an STM32H753 microcontroller. Built as an RMIT University Vietnam engineering capstone, it serves as an academic demonstrator and as the base for ongoing work on vision-based ball balancing with closed-loop control.
 
+**What it does**
+You give it three inputs: heave (Z), roll and pitch. The firmware solves the inverse kinematics for the three legs and steps the three actuators to the leg lengths. Motion control is open-loop.
+
+Two modes are available:
+- Manual: type `Z,roll,pitch` in Putty, for example `10,5,-3` (Z in mm, roll and pitch in degrees).
+- IMU (Sensor mode): type `IMU`. The platform copies the orientation of a BNO055 IMU, so you tilt the sensor by hand and the platform follows.
+
+The Start/Stop buttons start and stop the machine. Stop interrupts the motion straight away. To test one leg, type `A1,10,1` to extend actuator 1 by 10 mm.
+
+**How the firmware is organised** (`Core/Src`)
+- `ik.c`: inverse kinematics
+- `drive.c`: stepper pulses, homing and stop
+- `comms.c`: IMU, Putty commands, buttons and status LEDs
+- `control.c`: IDLE / RUNNING state machine
+
+**Digital twin**
+I modelled the platform in SolidWorks and Simscape Multibody before and alongside the hardware. The Simulink models in `simulation/matlab/` cover the platform, the controller algorithm, the IMU and the stepper motor. The inverse kinematics in `ik.c` is the C version of that MATLAB model.
+
+**My part**
+I was the system architect and team lead of the capstone. I built the digital twin (CAD and Simulink) and designed the industrial platform in SolidWorks (`cad/industrial`).
+
 **Hardware**
 STM32H753, 3× DM542 drivers, actuator specs (200 mm stroke, 12 mm lead), 24V power supply.
 
